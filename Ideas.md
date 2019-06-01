@@ -1,0 +1,1 @@
+https://waf.ninja/modsecurity-rules-verification/
