@@ -1,1 +1,1 @@
-https://waf.ninja/modsecurity-rules-verification/
+Tool for verifying modsec rules.  Has some other useful info, too: https://waf.ninja/modsecurity-rules-verification/
